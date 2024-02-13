@@ -16,7 +16,7 @@ The Yearly Price Calculator is designed to help users manage and forecast their 
 
 ## Getting Started
 
-To get started with the Yearly Price Calculator, simply access the application through [(https://github.com/egiday/Yearly-Price-Calculator/wiki/Home/)]. There is no need to create an account; you can start adding your subscriptions immediately.
+To get started with the Yearly Price Calculator, simply access the application through (https://github.com/egiday/Yearly-Price-Calculator/wiki/Home/). There is no need to create an account; you can start adding your subscriptions immediately.
 
 ## Features
 
@@ -60,4 +60,4 @@ We welcome contributions from the community! If you're interested in helping imp
 
 ## Support
 
-For support, please email us at [degiferocks123@gmail.com] or create an issue in our [issue tracker].
+For support, please email us at degiferocks123@gmail.com or create an issue in our [issue tracker].
