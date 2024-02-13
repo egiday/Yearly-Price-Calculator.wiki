@@ -67,7 +67,7 @@ A: Your privacy is our top priority. The application does not share any personal
 A: Currently, the application is designed for subscriptions with fixed costs. For variable costs, we recommend entering an average or typical monthly rate for the best approximation.
 
 **Q: What should I do if I encounter a bug or error?**  
-A: Please report any bugs or errors using our [issue tracker] or by contacting support at [support@email.com]. Include as much detail as possible about the issue, including steps to reproduce it, so we can address it promptly.
+A: Please report any bugs or errors using our [issue tracker] or by contacting support at [degiferocks123@gmail.com]. Include as much detail as possible about the issue, including steps to reproduce it, so we can address it promptly.
 
 **Q: Can I use the application offline?**  
 A: At the moment, the application requires an internet connection to access and use. We are considering developing an offline mode for future releases.
